@@ -1,0 +1,7 @@
+# Sample policy used by the README and the smoke test.
+# Statements below are deliberately a mix of good and bad.
+Allow group platform-admins to manage all-resources in tenancy
+Allow group app-readers to read object-family in compartment app-prod
+Allow any-user to read object-family in compartment app-prod
+Allow group app-writers to use object-family in compartment app-prod where request.principal.group.name = 'app-writers'
+Allow group app-writers to manage bucket in compartment app-prod
