@@ -1,0 +1,3 @@
+# Copy to terraform.tfvars and fill with your own values. terraform.tfvars is gitignored.
+tenancy_ocid = "ocid1.tenancy.oc1..exampleplaceholder"
+region       = "ap-mumbai-1"
